@@ -14,6 +14,13 @@ char3: str = chr(num3); char4 = chr(num4)
 
 rand_char_upper: str = "{}{}".format(char3, char4)
 
-rand_chars: str = rand_char_lower + rand_char_upper
+num5: int = random.randint(48, 57)
+num6: int = random.randint(48, 57)
+
+char5: str = chr(num5); char6 = chr(num6)
+
+rand_char_nums: str = "{}{}".format(char5, char6)
+
+rand_chars: str = rand_char_lower + rand_char_upper + rand_char_nums
 
 print(rand_chars)
