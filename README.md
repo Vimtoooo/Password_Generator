@@ -7,7 +7,7 @@ This project allows you to casually generate a random and precise password with 
 * **Python**:
     - `random`: Used to generate and manipulate over random decision making during process.
 * **Java**:
-    -`java.security.SecureRandom`: Package that provides cryptographically strong random numbers, making any generated passwords much harder to predict or crack.
+    - `java.security.SecureRandom`: Package that provides cryptographically strong random numbers, making any generated passwords much harder to predict or crack.
 
 ### Process of the Program (Python):
 
@@ -28,7 +28,7 @@ For an extra challenge, I had a go on making another password generator, but in 
 
 ### Process of the Program (Java):
 
-1. Import the `java.security.SecureRandom` package to deliver high-security passwords for the users, `import java.util.InputMismatchException` for handling non int entries by the user and the `java.util.Scanner` for user input.
+1. Import the `java.security.SecureRandom` package to deliver high-security passwords for the users, `java.util.InputMismatchException` for handling non int entries by the user and the `java.util.Scanner` for user input.
 2. Scanner is initialized and User is prompted to insert the length for the password to be generated, noting that if the passed argument is not a number, the `InputMismatchException` will be thrown, closing the scanner.
 3. If user passed zero into the `lenOfPassword` variable, method overloading will occur to set the length of the password to eight (by default), else, pass the inserted integer.
 4. GUARD CLAUSE: If the number is negative, throw an `IndexOutOfBoundsException` and close the scanner.
@@ -38,6 +38,7 @@ For an extra challenge, I had a go on making another password generator, but in 
 8. Decrement the `lenOfPassword` variable.
 9. Repeat steps 6, 7 and 8 until `lenOfPassword` reaches zero.
 10. Return the password, type-casting it into a String type.
+11. Close the scanner.
 
 #### How to run the Java File:
 
